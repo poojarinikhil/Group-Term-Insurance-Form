@@ -1,0 +1,28 @@
+INSERT INTO group_term_insurance (
+    emp_id, 
+    dependant_name, 
+    relation, 
+    nominee_percentage, 
+    date_of_birth, 
+    age, 
+    gender, 
+    mobile_no, 
+    email_id, 
+    active
+) VALUES 
+{{
+  nomineeUtils.prepareInsertData().map((nominee) => 
+    `(
+      '${nominee.emp_id}',
+      '${nominee.dependant_name.replace(/'/g, "''")}',
+      '${nominee.relation}',
+      ${nominee.nominee_percentage},
+      '${nominee.date_of_birth}',
+      ${nominee.age},
+      '${nominee.gender}',
+      '${nominee.mobile_no}',
+      '${nominee.email_id}',
+      ${nominee.active}
+    )`
+  ).join(',')
+}};

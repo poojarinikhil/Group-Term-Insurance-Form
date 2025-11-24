@@ -1,0 +1,4 @@
+{
+  "work_email": "{{username.text}}",
+  "password": "{{password.text}}"
+}

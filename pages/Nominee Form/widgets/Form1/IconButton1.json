@@ -1,0 +1,47 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 71,
+  "boxShadow": "none",
+  "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+  "buttonVariant": "PRIMARY",
+  "dynamicBindingPathList": [
+    {
+      "key": "buttonColor"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "iconName": "plus",
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "9iggxq9m63",
+  "leftColumn": 4,
+  "minWidth": 50,
+  "mobileBottomRow": 59,
+  "mobileLeftColumn": 5,
+  "mobileRightColumn": 9,
+  "mobileTopRow": 55,
+  "needsErrorInfo": false,
+  "onClick": "{{nomineeUtils.addNominee();}}",
+  "originalBottomRow": 75,
+  "originalTopRow": 71,
+  "parentColumnSpace": 11.15625,
+  "parentId": "9yg3ftr7e3",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "hug",
+  "rightColumn": 10,
+  "topRow": 65,
+  "type": "ICON_BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "djh6f5stii",
+  "widgetName": "IconButton1"
+}

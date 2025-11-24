@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "691d654ed021d10e5ed128f0_d65645ab-655d-48a6-8d57-6c5447d116ed",
+  "id": "Main Page_JSObject1",
+  "unpublishedCollection": {
+    "name": "JSObject1",
+    "pageId": "Main Page",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "nominees",
+        "value": "[{\n  id: 1,\n  name: \"\",\n  relation: \"\",\n  percentage: 0,\n  dob: \"\",\n  age: \"\",\n  sex: \"\",\n  mobile: \"\",\n  email: \"\"\n}, {\n  id: 2,\n  name: \"\",\n  relation: \"\",\n  percentage: 0,\n  dob: \"\",\n  age: \"\",\n  sex: \"\",\n  mobile: \"\",\n  email: \"\"\n}, {\n  id: 3,\n  name: \"\",\n  relation: \"\",\n  percentage: 0,\n  dob: \"\",\n  age: \"\",\n  sex: \"\",\n  mobile: \"\",\n  email: \"\"\n}]"
+      }
+    ]
+  }
+}

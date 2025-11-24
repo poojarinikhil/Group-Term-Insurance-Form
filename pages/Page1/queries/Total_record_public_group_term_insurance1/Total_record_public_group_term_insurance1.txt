@@ -1,0 +1,1 @@
+SELECT COUNT(*) from public.group_term_insurance where emp_id ilike '%{{Table1.searchText}}%';

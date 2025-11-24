@@ -1,0 +1,1 @@
+SELECT COUNT(*) from public.ats_recruitment_requests where request_id ilike '%{{Table1.searchText}}%';

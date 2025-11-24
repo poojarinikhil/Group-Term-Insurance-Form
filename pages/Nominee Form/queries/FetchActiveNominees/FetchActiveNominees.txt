@@ -1,0 +1,16 @@
+SELECT 
+    id,
+    emp_id,
+    dependant_name,
+    relation,
+    nominee_percentage,
+    date_of_birth,
+    age,
+    gender,
+    mobile_no,
+    email_id,
+    active
+FROM group_term_insurance
+WHERE emp_id = '{{appsmith.store.employee_data.user.employee_id}}'
+  AND active = true
+ORDER BY id ASC;

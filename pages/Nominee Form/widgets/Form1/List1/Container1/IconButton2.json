@@ -1,0 +1,63 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 4,
+  "boxShadow": "none",
+  "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+  "buttonVariant": "PRIMARY",
+  "dynamicBindingPathList": [
+    {
+      "key": "buttonColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "isVisible"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "onClick"
+    },
+    {
+      "key": "isVisible"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "iconName": "small-cross",
+  "isDisabled": "{{appsmith.store.nominees.length<=3}}",
+  "isLoading": false,
+  "isVisible": "{{appsmith.store.nominees.length>3}}",
+  "key": "9iggxq9m63",
+  "leftColumn": 60,
+  "minWidth": 50,
+  "mobileBottomRow": 59,
+  "mobileLeftColumn": 13,
+  "mobileRightColumn": 17,
+  "mobileTopRow": 55,
+  "needsErrorInfo": false,
+  "onClick": "{{nomineeUtils.removeNominee(currentIndex)}}",
+  "parentColumnSpace": 11.15625,
+  "parentId": "y9doop56q5",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "hug",
+  "rightColumn": 64,
+  "topRow": 0,
+  "type": "ICON_BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "5v0srfaftp",
+  "widgetName": "IconButton2"
+}
